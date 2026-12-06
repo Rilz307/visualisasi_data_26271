@@ -158,11 +158,11 @@ export function GlobalFilterBar() {
             <span className="flex h-6 w-6 items-center justify-center rounded-md bg-white text-slate-500 shadow-sm ring-1 ring-slate-200">
               <Filter className="h-3.5 w-3.5" />
             </span>
-            <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500">
+            <span className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-500">
               Filter Global
             </span>
             {filterCount > 0 ? (
-              <span className="rounded-full bg-teal-600 px-1.5 py-0.5 text-[10px] font-semibold text-white">
+              <span className="rounded-full bg-teal-600 px-1.5 py-0.5 text-[11px] font-semibold text-white">
                 {filterCount}
               </span>
             ) : null}
@@ -198,7 +198,7 @@ export function GlobalFilterBar() {
 
         <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-7">
           <div>
-            <label className="mb-1 block text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+            <label className="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">
               Tahun
             </label>
             <NativeSelect
@@ -272,7 +272,7 @@ export function GlobalFilterBar() {
                 key={chip.key}
                 type="button"
                 onClick={chip.onRemove}
-                className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-medium text-slate-600 shadow-sm transition-colors hover:border-rose-200 hover:text-rose-600"
+                className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-white px-2 py-0.5 text-[11px] font-medium text-slate-600 shadow-sm transition-colors hover:border-rose-200 hover:text-rose-600"
               >
                 {chip.label}
                 <X className="h-2.5 w-2.5" />

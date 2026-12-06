@@ -187,11 +187,11 @@ function OverviewContent({ data, metric }: { data: OverviewResponse; metric: Met
             selectedProvince={data.filters.provinsi[0] ?? null}
             height={380}
           />
-          <div className="flex flex-wrap items-center justify-between gap-2 px-2 pb-1 pt-1 text-[10px] text-slate-400">
+          <div className="flex flex-wrap items-center justify-between gap-2 px-2 pb-1 pt-1 text-xs text-slate-500">
             <span>
               {formatNumber(data.map.length)} provinsi memiliki data pada filter ini
             </span>
-            <span className="text-[9px]">
+            <span className="text-xs">
               Warna memakai skala logaritmik · klik provinsi untuk memfilter
             </span>
           </div>
@@ -205,7 +205,7 @@ function OverviewContent({ data, metric }: { data: OverviewResponse; metric: Met
         >
           <InsightList insights={data.insights} />
           {kpis.yoy_note ? (
-            <p className="rounded-md bg-amber-50 px-2 py-1.5 text-[10px] leading-relaxed text-amber-700">
+            <p className="rounded-md bg-amber-50 px-2 py-1.5 text-xs leading-relaxed text-amber-700">
               {kpis.yoy_note}
             </p>
           ) : null}
@@ -246,7 +246,7 @@ function OverviewContent({ data, metric }: { data: OverviewResponse; metric: Met
               <span className="text-2xl font-semibold tracking-tight text-slate-900">
                 {formatPercent(top5Share)}
               </span>
-              <span className="text-[10px] text-slate-400">
+              <span className="text-xs text-slate-500">
                 {metric === "volume" ? "pangsa volume" : "pangsa nilai"} 5 provinsi
               </span>
             </div>
@@ -259,25 +259,25 @@ function OverviewContent({ data, metric }: { data: OverviewResponse; metric: Met
           </div>
           <div className="grid grid-cols-2 gap-2">
             <div className="rounded-lg border border-slate-100 bg-slate-50/70 p-2.5">
-              <p className="text-[9px] uppercase tracking-wide text-slate-400">Provinsi</p>
+              <p className="text-xs font-medium text-slate-500">Provinsi</p>
               <p className="mt-0.5 text-sm font-semibold text-slate-800">
                 {formatNumber(data.scope.province_count)}
               </p>
             </div>
             <div className="rounded-lg border border-slate-100 bg-slate-50/70 p-2.5">
-              <p className="text-[9px] uppercase tracking-wide text-slate-400">Kab/Kota</p>
+              <p className="text-xs font-medium text-slate-500">Kab/Kota</p>
               <p className="mt-0.5 text-sm font-semibold text-slate-800">
                 {formatNumber(data.scope.regency_count)}
               </p>
             </div>
             <div className="rounded-lg border border-slate-100 bg-slate-50/70 p-2.5">
-              <p className="text-[9px] uppercase tracking-wide text-slate-400">Sub-sektor</p>
+              <p className="text-xs font-medium text-slate-500">Sub-sektor</p>
               <p className="mt-0.5 text-sm font-semibold text-slate-800">
                 {formatNumber(data.scope.sector_count)}
               </p>
             </div>
             <div className="rounded-lg border border-slate-100 bg-slate-50/70 p-2.5">
-              <p className="text-[9px] uppercase tracking-wide text-slate-400">Baris data</p>
+              <p className="text-xs font-medium text-slate-500">Baris data</p>
               <p className="mt-0.5 text-sm font-semibold text-slate-800">
                 {formatNumber(data.scope.row_count)}
               </p>
@@ -286,7 +286,7 @@ function OverviewContent({ data, metric }: { data: OverviewResponse; metric: Met
           <button
             type="button"
             onClick={resetAll}
-            className="w-full rounded-md border border-slate-200 bg-white py-1.5 text-[10px] font-medium text-slate-500 transition-colors hover:border-teal-300 hover:text-teal-700"
+            className="w-full rounded-md border border-slate-200 bg-white py-1.5 text-xs font-medium text-slate-500 transition-colors hover:border-teal-300 hover:text-teal-700"
           >
             Tampilkan seluruh Indonesia
           </button>
@@ -299,7 +299,7 @@ function OverviewContent({ data, metric }: { data: OverviewResponse; metric: Met
           subtitle="Klik untuk memfilter seluruh dashboard ke provinsi tersebut."
           icon={MapPin}
           action={
-            <span className="text-[10px] text-slate-400">
+            <span className="text-xs text-slate-500">
               Top {Math.min(10, provinces.length)}
             </span>
           }
@@ -325,7 +325,7 @@ function OverviewContent({ data, metric }: { data: OverviewResponse; metric: Met
           subtitle="Klik untuk memfilter kelompok/jenis ikan pada dashboard."
           icon={Fish}
           action={
-            <span className="text-[10px] text-slate-400">
+            <span className="text-xs text-slate-500">
               Top {Math.min(10, commodities.length)}
             </span>
           }

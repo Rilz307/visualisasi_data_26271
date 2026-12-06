@@ -36,7 +36,7 @@ export function Panel({
               {title}
             </h2>
             {subtitle ? (
-              <p className="mt-0.5 text-[11px] leading-relaxed text-slate-500">
+              <p className="mt-0.5 text-xs leading-relaxed text-slate-500">
                 {subtitle}
               </p>
             ) : null}
@@ -46,7 +46,7 @@ export function Panel({
       </div>
       <div className={cn("flex-1 p-4", bodyClassName)}>{children}</div>
       {footer ? (
-        <div className="border-t border-slate-100 px-4 py-2.5 text-[10px] leading-relaxed text-slate-400">
+        <div className="border-t border-slate-100 px-4 py-2.5 text-xs leading-relaxed text-slate-500">
           {footer}
         </div>
       ) : null}

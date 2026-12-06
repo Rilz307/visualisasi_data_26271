@@ -56,12 +56,12 @@ const BASE_LAYOUT: Partial<Layout> = {
   paper_bgcolor: "rgba(0,0,0,0)",
   plot_bgcolor: "rgba(0,0,0,0)",
   font: CHART_FONT,
-  margin: { l: 52, r: 16, t: 12, b: 42 },
+  margin: { l: 56, r: 16, t: 14, b: 48 },
   hovermode: "closest",
   hoverlabel: {
     bgcolor: "#0F172A",
     bordercolor: "#0F172A",
-    font: { ...CHART_FONT, color: "#FFFFFF", size: 11 },
+    font: { ...CHART_FONT, color: "#FFFFFF", size: 12 },
     align: "left",
   },
   colorway: [
@@ -92,7 +92,7 @@ const BASE_LAYOUT: Partial<Layout> = {
     orientation: "h",
     y: -0.18,
     x: 0,
-    font: { ...CHART_FONT, size: 10 },
+    font: { ...CHART_FONT, size: 11 },
   },
 };
 

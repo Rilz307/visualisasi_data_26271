@@ -18,7 +18,7 @@ export function HeatmapChart({
   if (heatmap.provinces.length === 0 || heatmap.groups.length === 0) {
     return (
       <div
-        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-400"
+        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-500"
         style={{ height }}
       >
         Tidak ada matriks wilayah × komoditas pada filter ini.
@@ -69,10 +69,10 @@ export function HeatmapChart({
     colorbar: {
       thickness: 8,
       len: 0.75,
-      tickfont: { size: 8 },
+      tickfont: { size: 10 },
       title: {
         text: metric === "volume" ? "Pangsa volume" : "Pangsa nilai",
-        font: { size: 9 },
+        font: { size: 10 },
         side: "right",
       },
       tickformat: ".0%",
@@ -86,16 +86,16 @@ export function HeatmapChart({
       height={height}
       data={[trace]}
       layout={{
-        margin: { l: 150, r: 78, t: 48, b: 108 },
+        margin: { l: 168, r: 88, t: 56, b: 124 },
         xaxis: {
           tickangle: -38,
-          tickfont: { size: 9 },
+          tickfont: { size: 11 },
           side: "bottom",
           automargin: true,
         },
         yaxis: {
           autorange: "reversed",
-          tickfont: { size: 9 },
+          tickfont: { size: 11 },
           automargin: true,
         },
         annotations: [
@@ -109,7 +109,7 @@ export function HeatmapChart({
                 ? "Intensitas warna = pangsa volume kelompok dalam provinsi"
                 : "Intensitas warna = pangsa nilai kelompok dalam provinsi",
             showarrow: false,
-            font: { size: 9, color: "#94A3B8" },
+            font: { size: 10, color: "#94A3B8" },
           },
         ],
       }}

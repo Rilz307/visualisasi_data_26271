@@ -37,7 +37,7 @@ export function TrendChart({
   if (years.length === 0) {
     return (
       <div
-        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-400"
+        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-500"
         style={{ height }}
       >
         Tidak ada data tren historis untuk filter ini.
@@ -101,7 +101,7 @@ export function TrendChart({
       height={height}
       data={totalTrace ? [...traces, totalTrace] : traces}
       layout={{
-        margin: { l: 58, r: 16, t: 16, b: 54 },
+        margin: { l: 64, r: 16, t: 18, b: 60 },
         xaxis: {
           type: "linear",
           tickmode: "array",
@@ -114,7 +114,7 @@ export function TrendChart({
         yaxis: {
           gridcolor: "#F1F5F9",
           zeroline: false,
-          tickfont: { size: 9 },
+          tickfont: { size: 11 },
           separatethousands: true,
         },
         hovermode: "x unified",
@@ -122,7 +122,7 @@ export function TrendChart({
           orientation: "h",
           y: -0.2,
           x: 0,
-          font: { size: 10 },
+          font: { size: 11 },
         },
         shapes: Array.from(incomplete).map((year) => ({
           type: "line",
@@ -141,7 +141,7 @@ export function TrendChart({
           yref: "paper",
           text: `${year} parsial`,
           showarrow: false,
-          font: { size: 8, color: "#B45309" },
+          font: { size: 10, color: "#B45309" },
           bgcolor: "rgba(255,251,235,0.9)",
         })),
       }}

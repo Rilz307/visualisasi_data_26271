@@ -79,7 +79,7 @@ export function MultiSelect({
   return (
     <div className={cn("min-w-0", className)}>
       {label ? (
-        <label className="mb-1 block text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+        <label className="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">
           {label}
         </label>
       ) : null}
@@ -96,7 +96,7 @@ export function MultiSelect({
             <span className="truncate">{triggerLabel}</span>
             <span className="flex shrink-0 items-center gap-1">
               {value.length > 0 ? (
-                <span className="rounded bg-teal-50 px-1.5 py-0.5 text-[10px] font-semibold text-teal-700">
+                <span className="rounded bg-teal-50 px-1.5 py-0.5 text-[11px] font-semibold text-teal-700">
                   {value.length}
                 </span>
               ) : null}
@@ -135,7 +135,7 @@ export function MultiSelect({
 
             <div className="max-h-64 overflow-y-auto pr-0.5">
               {filtered.length === 0 ? (
-                <p className="px-2 py-6 text-center text-xs text-slate-400">{emptyText}</p>
+                <p className="px-2 py-6 text-center text-xs text-slate-500">{emptyText}</p>
               ) : (
                 visible.map((option) => {
                   const checked = selectedSet.has(option.value);
@@ -162,7 +162,7 @@ export function MultiSelect({
                       />
                       <span className="min-w-0 flex-1 truncate">{option.label}</span>
                       {option.hint ? (
-                        <span className="shrink-0 text-[10px] text-slate-400">{option.hint}</span>
+                        <span className="shrink-0 text-[11px] text-slate-500">{option.hint}</span>
                       ) : null}
                     </label>
                   );
@@ -171,7 +171,7 @@ export function MultiSelect({
             </div>
 
             {filtered.length > visible.length ? (
-              <p className="px-2 py-1.5 text-[10px] text-slate-400">
+              <p className="px-2 py-1.5 text-[11px] text-slate-500">
                 Menampilkan {visible.length} dari {filtered.length}. Gunakan pencarian untuk
                 mempersempit.
               </p>
@@ -181,14 +181,14 @@ export function MultiSelect({
               <button
                 type="button"
                 onClick={() => onChange(filtered.map((option) => option.value))}
-                className="rounded px-2 py-1 text-[11px] font-medium text-teal-700 hover:bg-teal-50"
+                className="rounded px-2 py-1 text-xs font-medium text-teal-700 hover:bg-teal-50"
               >
                 Pilih semua
               </button>
               <button
                 type="button"
                 onClick={() => onChange([])}
-                className="rounded px-2 py-1 text-[11px] font-medium text-slate-500 hover:bg-slate-100"
+                className="rounded px-2 py-1 text-xs font-medium text-slate-500 hover:bg-slate-100"
               >
                 Bersihkan
               </button>

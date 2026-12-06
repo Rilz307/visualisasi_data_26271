@@ -19,7 +19,7 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
         </div>
         <div className="min-w-0">
           <p className="text-sm font-semibold tracking-tight text-white">KKP Insight</p>
-          <p className="truncate text-[10px] uppercase tracking-[0.16em] text-slate-400">
+          <p className="truncate text-[11px] uppercase tracking-[0.16em] text-slate-400">
             Fisheries Intelligence
           </p>
         </div>
@@ -28,7 +28,7 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
       <div className="mx-5 h-px bg-white/10" />
 
       <div className="flex-1 overflow-y-auto px-3 py-4">
-        <p className="mb-2 px-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">
+        <p className="mb-2 px-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-400">
           Workspace
         </p>
         <nav className="space-y-0.5">
@@ -56,14 +56,14 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
                     "flex h-7 w-7 shrink-0 items-center justify-center rounded-md transition-colors",
                     active
                       ? "bg-teal-500/20 text-teal-300"
-                      : "bg-white/5 text-slate-500 group-hover:text-slate-300",
+                      : "bg-white/5 text-slate-400 group-hover:text-slate-300",
                   )}
                 >
                   <Icon className="h-4 w-4" />
                 </span>
                 <span className="min-w-0">
                   <span className="block truncate font-medium">{item.label}</span>
-                  <span className="block truncate text-[10px] text-slate-500 group-hover:text-slate-400">
+                  <span className="block truncate text-[11px] text-slate-400 group-hover:text-slate-300">
                     {item.short}
                   </span>
                 </span>
@@ -75,11 +75,11 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
 
       <div className="px-3 pb-4">
         <div className="rounded-xl border border-white/10 bg-white/[0.04] p-3">
-          <div className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+          <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
             <Database className="h-3.5 w-3.5 text-teal-300" />
             Sumber Data
           </div>
-          <p className="mt-2 text-[11px] leading-relaxed text-slate-300">
+          <p className="mt-2 text-xs leading-relaxed text-slate-300">
             {metadata?.dataset_name ?? "Data Statistik Produksi Perikanan KKP"}
           </p>
           <div className="mt-2.5 flex items-center gap-1.5">
@@ -89,16 +89,16 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
                 error ? "bg-rose-400" : metadata ? "bg-emerald-400" : "bg-amber-400",
               )}
             />
-            <span className="text-[10px] text-slate-500">
+            <span className="text-[11px] text-slate-400">
               {error
-                ? "Backend tidak terhubung"
+                ? "API tidak terhubung"
                 : metadata
                   ? `${metadata.totals.rows ? "Data aktif" : "Data kosong"} · ${metadata.years[0]}–${metadata.years[metadata.years.length - 1]}`
                   : "Memuat metadata…"}
             </span>
           </div>
         </div>
-        <div className="mt-3 flex items-center justify-between px-1 text-[9px] uppercase tracking-wider text-slate-600">
+        <div className="mt-3 flex items-center justify-between px-1 text-[11px] uppercase tracking-wider text-slate-400">
           <span className="flex items-center gap-1">
             <Activity className="h-3 w-3" />
             Executive BI

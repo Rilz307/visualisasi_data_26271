@@ -175,7 +175,7 @@ export function IndonesiaMap({
         style={{ height }}
       >
         <span className="font-semibold">Peta tidak dapat dimuat</span>
-        <span className="text-[11px] text-rose-500">{error.message}</span>
+        <span className="text-xs text-rose-500">{error.message}</span>
       </div>
     );
   }
@@ -183,7 +183,7 @@ export function IndonesiaMap({
   if (!geojson || !projected) {
     return (
       <div
-        className="flex items-center justify-center rounded-lg border border-slate-100 bg-slate-50/70 text-xs text-slate-400"
+        className="flex items-center justify-center rounded-lg border border-slate-100 bg-slate-50/70 text-xs text-slate-500"
         style={{ height }}
       >
         Memuat batas wilayah 38 provinsi…
@@ -194,7 +194,7 @@ export function IndonesiaMap({
   if (map.length === 0) {
     return (
       <div
-        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-400"
+        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-500"
         style={{ height }}
       >
         Tidak ada data wilayah pada filter ini.
@@ -267,10 +267,10 @@ export function IndonesiaMap({
 
       {hover && hoverRow ? (
         <div
-          className="pointer-events-none absolute z-20 w-52 -translate-x-1/2 -translate-y-full rounded-lg border border-slate-700 bg-navy-950/95 px-2.5 py-2 text-[10px] leading-relaxed text-white shadow-xl"
+          className="pointer-events-none absolute z-20 w-52 -translate-x-1/2 -translate-y-full rounded-lg border border-slate-700 bg-navy-950/95 px-2.5 py-2 text-xs leading-relaxed text-white shadow-xl"
           style={{ left: hover.x, top: hover.y }}
         >
-          <p className="text-[11px] font-semibold">{titleCase(hover.provinsi)}</p>
+          <p className="text-xs font-semibold">{titleCase(hover.provinsi)}</p>
           <p className="mt-0.5 text-slate-300">
             Volume {formatTon(hoverRow.volume_ton)} ·{" "}
             {formatPercent(hoverRow.share_volume)}
@@ -282,19 +282,19 @@ export function IndonesiaMap({
               ? `${formatRupiah(hoverRow.harga_per_kg)}/kg`
               : "—"}
           </p>
-          <p className="mt-0.5 text-slate-400">
+          <p className="mt-0.5 text-slate-300">
             Utama: {titleCase(hoverRow.top_komoditas || "—")}
           </p>
         </div>
       ) : null}
 
       <div className="pointer-events-none absolute inset-x-0 bottom-2 flex flex-col items-center gap-1">
-        <div className="flex items-center gap-2 rounded-full bg-white/85 px-2 py-1 text-[9px] text-slate-500 shadow-sm ring-1 ring-slate-200/70 backdrop-blur-sm">
+        <div className="flex items-center gap-2 rounded-full bg-white/85 px-2 py-1 text-[11px] text-slate-500 shadow-sm ring-1 ring-slate-200/70 backdrop-blur-sm">
           <span>{metric === "volume" ? "Volume (Ton)" : "Nilai (Rp)"}</span>
           <span className="h-1.5 w-28 rounded-full" style={{ background: `linear-gradient(90deg, ${COLOR_STOPS.map(([stop, color]) => `${color} ${stop * 100}%`).join(", ")})` }} />
           <span>skala log</span>
         </div>
-        <div className="flex w-56 justify-between text-[8px] text-slate-400">
+        <div className="flex w-56 justify-between text-[11px] text-slate-500">
           {tickValues.map((value, index) => (
             <span key={value}>{tickLabels[index]}</span>
           ))}

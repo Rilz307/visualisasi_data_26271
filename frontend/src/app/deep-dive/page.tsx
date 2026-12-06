@@ -103,13 +103,13 @@ function DeepDiveContent({
             >
               <div className="flex items-center justify-between gap-2">
                 <span
-                  className="inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wide text-white"
+                  className="inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-white"
                   style={{ background: meta?.color ?? "#64748B" }}
                 >
                   <Target className="h-2.5 w-2.5" />
                   {meta?.short ?? quadrant.label}
                 </span>
-                <span className="text-[10px] text-slate-400">
+                <span className="text-xs text-slate-500">
                   {formatNumber(quadrant.count)} unit
                 </span>
               </div>
@@ -117,13 +117,13 @@ function DeepDiveContent({
                 <span className="text-xl font-semibold text-slate-900">
                   {formatPercent(quadrant.share_volume)}
                 </span>
-                <span className="text-[10px] text-slate-400">volume</span>
+                <span className="text-xs text-slate-500">volume</span>
               </div>
-              <p className="mt-0.5 text-[10px] text-slate-500">
+              <p className="mt-0.5 text-xs text-slate-500">
                 {formatPercent(quadrant.share_nilai)} nilai ·{" "}
                 {formatTon(quadrant.volume_ton)}
               </p>
-              <p className="mt-1.5 line-clamp-2 text-[10px] leading-relaxed text-slate-400">
+              <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-slate-500">
                 {meta?.description}
               </p>
             </div>
@@ -204,7 +204,7 @@ function DeepDiveContent({
           >
             <div className="grid grid-cols-2 gap-2">
               <div className="rounded-lg bg-slate-50 p-2.5">
-                <p className="text-[9px] uppercase tracking-wide text-slate-400">Median</p>
+                <p className="text-xs font-medium text-slate-500">Median</p>
                 <p className="text-base font-semibold text-slate-900">
                   {data.price_stats.median === null
                     ? "—"
@@ -212,7 +212,7 @@ function DeepDiveContent({
                 </p>
               </div>
               <div className="rounded-lg bg-slate-50 p-2.5">
-                <p className="text-[9px] uppercase tracking-wide text-slate-400">P90</p>
+                <p className="text-xs font-medium text-slate-500">P90</p>
                 <p className="text-base font-semibold text-slate-900">
                   {data.price_stats.p90 === null
                     ? "—"
@@ -220,7 +220,7 @@ function DeepDiveContent({
                 </p>
               </div>
               <div className="rounded-lg bg-slate-50 p-2.5">
-                <p className="text-[9px] uppercase tracking-wide text-slate-400">P25</p>
+                <p className="text-xs font-medium text-slate-500">P25</p>
                 <p className="text-sm font-semibold text-slate-700">
                   {data.price_stats.p25 === null
                     ? "—"
@@ -228,7 +228,7 @@ function DeepDiveContent({
                 </p>
               </div>
               <div className="rounded-lg bg-slate-50 p-2.5">
-                <p className="text-[9px] uppercase tracking-wide text-slate-400">P75</p>
+                <p className="text-xs font-medium text-slate-500">P75</p>
                 <p className="text-sm font-semibold text-slate-700">
                   {data.price_stats.p75 === null
                     ? "—"
@@ -236,7 +236,7 @@ function DeepDiveContent({
                 </p>
               </div>
             </div>
-            <p className="mt-2 text-[10px] leading-relaxed text-slate-400">
+            <p className="mt-2 text-xs leading-relaxed text-slate-500">
               {data.price_stats.method}
             </p>
           </Panel>
@@ -261,7 +261,7 @@ function DeepDiveContent({
                       <p className="truncate font-medium text-slate-800">
                         {titleCase(row.label)}
                       </p>
-                      <p className="text-[9px] text-slate-400">{row.reason}</p>
+                      <p className="text-xs text-slate-500">{row.reason}</p>
                     </div>
                   ),
                 },

@@ -177,7 +177,7 @@ export const PLOTLY_CONFIG = {
 
 export const CHART_FONT = {
   family:
-    'ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
-  size: 11,
+    '"Inter Variable", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
+  size: 12,
   color: "#475569",
 };

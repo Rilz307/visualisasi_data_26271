@@ -131,7 +131,7 @@ function CommoditiesContent({
         subtitle="Luas blok mengikuti metrik aktif. Klik blok untuk memfilter komoditas/kelompok."
         icon={Layers}
         action={
-          <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2 py-0.5 text-[10px] text-slate-500">
+          <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-500">
             <Tags className="h-3 w-3" />
             {formatNumber(data.scope.group_count)} kelompok ·{" "}
             {formatNumber(data.scope.commodity_count)} komoditas
@@ -185,7 +185,7 @@ function CommoditiesContent({
                 header: "#",
                 align: "center",
                 render: (_row, index) => (
-                  <span className="inline-flex h-5 w-5 items-center justify-center rounded bg-slate-100 text-[10px] font-semibold text-slate-500">
+                  <span className="inline-flex h-5 w-5 items-center justify-center rounded bg-slate-100 text-xs font-semibold text-slate-500">
                     {index + 1}
                   </span>
                 ),
@@ -198,7 +198,7 @@ function CommoditiesContent({
                     <p className="truncate font-medium text-slate-800">
                       {titleCase(row.komoditas)}
                     </p>
-                    <p className="truncate text-[9px] text-slate-400">
+                    <p className="truncate text-xs text-slate-500">
                       {titleCase(row.kelompok_ikan)}
                       {row.has_species_detail ? " · rincian jenis ikan" : ""}
                     </p>
@@ -246,7 +246,7 @@ function CommoditiesContent({
           icon={Scale}
         >
           {stats.median === null ? (
-            <p className="rounded-lg border border-dashed border-slate-200 bg-slate-50/60 p-4 text-center text-xs text-slate-400">
+            <p className="rounded-lg border border-dashed border-slate-200 bg-slate-50/60 p-4 text-center text-xs text-slate-500">
               Tidak ada unit yang melewati ambang volume.
             </p>
           ) : (
@@ -254,7 +254,7 @@ function CommoditiesContent({
               <div className="rounded-lg border border-slate-100 bg-slate-50/60 p-3">
                 <div className="flex items-end justify-between">
                   <div>
-                    <p className="text-[9px] uppercase tracking-wide text-slate-400">
+                    <p className="text-xs font-medium text-slate-500">
                       Median
                     </p>
                     <p className="text-xl font-semibold text-slate-900">
@@ -262,7 +262,7 @@ function CommoditiesContent({
                     </p>
                   </div>
                   <div className="text-right">
-                    <p className="text-[9px] uppercase tracking-wide text-slate-400">
+                    <p className="text-xs font-medium text-slate-500">
                       P90
                     </p>
                     <p className="text-sm font-semibold text-teal-700">
@@ -284,14 +284,14 @@ function CommoditiesContent({
                     />
                   </div>
                 ) : null}
-                <div className="mt-1 flex justify-between text-[9px] text-slate-400">
+                <div className="mt-1 flex justify-between text-xs text-slate-500">
                   <span>P25 {formatPrice(stats.p25)}</span>
                   <span>P75 {formatPrice(stats.p75)}</span>
                 </div>
               </div>
 
               <div className="space-y-2">
-                <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-400">
+                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
                   Harga tertinggi per kg
                 </p>
                 <SimpleTable
@@ -328,7 +328,7 @@ function CommoditiesContent({
                   ]}
                 />
               </div>
-              <p className="text-[10px] leading-relaxed text-slate-400">{stats.method}</p>
+              <p className="text-xs leading-relaxed text-slate-500">{stats.method}</p>
             </div>
           )}
         </Panel>
@@ -355,7 +355,7 @@ function CommoditiesContent({
                     <p className="truncate font-medium text-slate-800">
                       {titleCase(row.komoditas)}
                     </p>
-                    <p className="text-[9px] text-slate-400">
+                    <p className="text-xs text-slate-500">
                       {row.direction === "volume_heavy"
                         ? "Lebih kuat secara volume"
                         : "Lebih kuat secara nilai"}
@@ -411,7 +411,7 @@ function CommoditiesContent({
           <button
             type="button"
             onClick={resetAll}
-            className="mt-3 w-full rounded-md border border-slate-200 bg-white py-1.5 text-[10px] font-medium text-slate-500 transition-colors hover:border-teal-300 hover:text-teal-700"
+            className="mt-3 w-full rounded-md border border-slate-200 bg-white py-1.5 text-xs font-medium text-slate-500 transition-colors hover:border-teal-300 hover:text-teal-700"
           >
             Tampilkan seluruh komoditas nasional
           </button>

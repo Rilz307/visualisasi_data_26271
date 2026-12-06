@@ -40,7 +40,7 @@ export function Segmented<T extends string>({
             onClick={() => onChange(option.value)}
             className={cn(
               "inline-flex items-center justify-center gap-1.5 rounded-md font-medium transition-all",
-              size === "sm" ? "h-7 px-2 text-[11px]" : "h-8 px-3 text-xs",
+              size === "sm" ? "h-7 px-2 text-xs" : "h-8 px-3 text-xs",
               active
                 ? "bg-white text-navy-950 shadow-sm ring-1 ring-slate-200"
                 : "text-slate-500 hover:text-slate-800",

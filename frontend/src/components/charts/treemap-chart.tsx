@@ -34,7 +34,7 @@ export function TreemapChart({
   if (usable.length === 0) {
     return (
       <div
-        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-400"
+        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-500"
         style={{ height }}
       >
         Tidak ada komoditas pada filter ini.
@@ -78,7 +78,7 @@ export function TreemapChart({
         : "",
     ),
     textinfo: "text",
-    textfont: { size: 11, color: "#FFFFFF" },
+    textfont: { size: 12, color: "#FFFFFF" },
     marker: {
       colors: usable.map(colorFor),
       line: { color: "rgba(255,255,255,0.65)", width: 1.5 },

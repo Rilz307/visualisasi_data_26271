@@ -33,7 +33,7 @@ export function DonutChart({
   if (filtered.length === 0) {
     return (
       <div
-        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-400"
+        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-500"
         style={{ height }}
       >
         Tidak ada komposisi untuk filter ini.
@@ -56,7 +56,7 @@ export function DonutChart({
       line: { color: "#FFFFFF", width: 2 },
     },
     textinfo: "percent",
-    textfont: { size: 10, color: "#FFFFFF" },
+    textfont: { size: 12, color: "#FFFFFF" },
     insidetextorientation: "horizontal",
     sort: false,
     customdata: filtered.map((item) => [
@@ -84,11 +84,11 @@ export function DonutChart({
           y: 0.5,
           xanchor: "left",
           yanchor: "middle",
-          font: { size: 10 },
+          font: { size: 12 },
         },
         annotations: [
           {
-            text: `<span style="font-size:9px;color:#94A3B8;text-transform:uppercase;letter-spacing:0.08em">${centerLabel}</span><br><span style="font-size:14px;font-weight:600;color:#0F172A">${computedCenter}</span>`,
+            text: `<span style="font-size:10px;color:#94A3B8;text-transform:uppercase;letter-spacing:0.08em">${centerLabel}</span><br><span style="font-size:14px;font-weight:600;color:#0F172A">${computedCenter}</span>`,
             showarrow: false,
             x: 0.5,
             y: 0.5,
