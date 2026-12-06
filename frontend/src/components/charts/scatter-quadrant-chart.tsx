@@ -27,7 +27,7 @@ export function ScatterQuadrantChart({
   if (usable.length === 0) {
     return (
       <div
-        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-400"
+        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-500"
         style={{ height }}
       >
         Tidak ada unit pada filter ini.
@@ -108,13 +108,13 @@ export function ScatterQuadrantChart({
       height={height}
       data={traces}
       layout={{
-        margin: { l: 72, r: 20, t: 16, b: 58 },
+        margin: { l: 80, r: 20, t: 18, b: 64 },
         xaxis: {
-          title: { text: xTitle, font: { size: 10, color: "#64748B" } },
+          title: { text: xTitle, font: { size: 11, color: "#64748B" } },
           type: logScale ? "log" : "linear",
           gridcolor: "#F1F5F9",
           zeroline: false,
-          tickfont: { size: 9 },
+          tickfont: { size: 11 },
           ...(logScale
             ? {
                 tickvals: [1e2, 1e3, 1e4, 1e5, 1e6, 1e7],
@@ -123,11 +123,11 @@ export function ScatterQuadrantChart({
             : {}),
         },
         yaxis: {
-          title: { text: yTitle, font: { size: 10, color: "#64748B" } },
+          title: { text: yTitle, font: { size: 11, color: "#64748B" } },
           type: logScale ? "log" : "linear",
           gridcolor: "#F1F5F9",
           zeroline: false,
-          tickfont: { size: 9 },
+          tickfont: { size: 11 },
           separatethousands: true,
           ...(logScale
             ? {
@@ -149,7 +149,7 @@ export function ScatterQuadrantChart({
           orientation: "h",
           y: -0.2,
           x: 0,
-          font: { size: 10 },
+          font: { size: 11 },
         },
         annotations: [
           {
@@ -159,7 +159,7 @@ export function ScatterQuadrantChart({
             yref: "paper",
             text: "median volume",
             showarrow: false,
-            font: { size: 8, color: "#94A3B8" },
+            font: { size: 10, color: "#94A3B8" },
           },
           {
             x: 1.01,
@@ -169,7 +169,7 @@ export function ScatterQuadrantChart({
             text: "median nilai",
             showarrow: false,
             textangle: -90,
-            font: { size: 8, color: "#94A3B8" },
+            font: { size: 10, color: "#94A3B8" },
           },
         ],
       }}

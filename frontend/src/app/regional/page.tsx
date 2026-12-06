@@ -169,7 +169,7 @@ function RegionalContent({ data, metric }: { data: RegionalResponse; metric: Met
                 Hapus pilihan
               </Button>
             ) : (
-              <span className="text-[10px] text-slate-400">
+              <span className="text-xs text-slate-500">
                 {formatNumber(data.provinces.length)} provinsi
               </span>
             )
@@ -208,24 +208,24 @@ function RegionalContent({ data, metric }: { data: RegionalResponse; metric: Met
           >
             <div className="grid grid-cols-2 gap-2">
               <div className="rounded-lg bg-slate-50 p-2.5">
-                <p className="text-[9px] uppercase tracking-wide text-slate-400">
+                <p className="text-xs font-medium text-slate-500">
                   Komoditas utama
                 </p>
-                <p className="truncate text-[11px] font-semibold text-slate-800">
+                <p className="truncate text-xs font-semibold text-slate-800">
                   {titleCase(selected.top_komoditas)}
                 </p>
               </div>
               <div className="rounded-lg bg-slate-50 p-2.5">
-                <p className="text-[9px] uppercase tracking-wide text-slate-400">
+                <p className="text-xs font-medium text-slate-500">
                   Kelompok utama
                 </p>
-                <p className="truncate text-[11px] font-semibold text-slate-800">
+                <p className="truncate text-xs font-semibold text-slate-800">
                   {titleCase(selected.top_kelompok)}
                 </p>
               </div>
             </div>
             <div className="mt-3">
-              <p className="mb-1.5 text-[10px] font-semibold uppercase tracking-wide text-slate-400">
+              <p className="mb-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500">
                 Komoditas teratas
               </p>
               <RankList
@@ -243,7 +243,7 @@ function RegionalContent({ data, metric }: { data: RegionalResponse; metric: Met
               />
             </div>
             <div className="mt-3 rounded-lg border border-teal-100 bg-teal-50/60 p-2.5">
-              <p className="flex items-center gap-1 text-[10px] font-medium text-teal-800">
+              <p className="flex items-center gap-1 text-xs font-medium text-teal-800">
                 <CircleDot className="h-3 w-3" />
                 Klik kabupaten pada tabel di bawah untuk memfilter lebih dalam.
               </p>
@@ -257,13 +257,13 @@ function RegionalContent({ data, metric }: { data: RegionalResponse; metric: Met
           >
             <div className="grid grid-cols-2 gap-2">
               <div className="rounded-lg bg-slate-50 p-2.5">
-                <p className="text-[9px] uppercase tracking-wide text-slate-400">Gini</p>
+                <p className="text-xs font-medium text-slate-500">Gini</p>
                 <p className="text-lg font-semibold text-slate-900">
                   {formatNumber(disparity.gini, 3)}
                 </p>
               </div>
               <div className="rounded-lg bg-slate-50 p-2.5">
-                <p className="text-[9px] uppercase tracking-wide text-slate-400">HHI</p>
+                <p className="text-xs font-medium text-slate-500">HHI</p>
                 <p className="text-lg font-semibold text-slate-900">
                   {formatNumber(disparity.hhi, 3)}
                 </p>
@@ -273,25 +273,25 @@ function RegionalContent({ data, metric }: { data: RegionalResponse; metric: Met
               height={188}
               data={[lorenzTrace, equalityTrace]}
               layout={{
-                margin: { l: 44, r: 12, t: 14, b: 34 },
+                margin: { l: 52, r: 12, t: 16, b: 40 },
                 xaxis: {
                   tickformat: ".0%",
                   range: [0, 1],
                   zeroline: false,
                   gridcolor: "#F1F5F9",
-                  tickfont: { size: 9 },
+                  tickfont: { size: 11 },
                 },
                 yaxis: {
                   tickformat: ".0%",
                   range: [0, 1],
                   zeroline: false,
                   gridcolor: "#F1F5F9",
-                  tickfont: { size: 9 },
+                  tickfont: { size: 11 },
                 },
                 showlegend: false,
               }}
             />
-            <p className="mt-1 text-[10px] leading-relaxed text-slate-400">
+            <p className="mt-1 text-xs leading-relaxed text-slate-500">
               Semakin jauh kurva dari garis diagonal, semakin tinggi ketimpangan
               antarkabupaten/kota/provinsi.
             </p>
@@ -304,7 +304,7 @@ function RegionalContent({ data, metric }: { data: RegionalResponse; metric: Met
           title="Peringkat Provinsi"
           subtitle="Klik baris untuk memfilter dashboard ke provinsi tersebut."
           icon={MapPin}
-          action={<span className="text-[10px] text-slate-400">{provinces.length} provinsi</span>}
+          action={<span className="text-xs text-slate-500">{provinces.length} provinsi</span>}
         >
           <SimpleTable
             rows={provinces}
@@ -319,7 +319,7 @@ function RegionalContent({ data, metric }: { data: RegionalResponse; metric: Met
                 render: (row) => (
                   <div>
                     <p className="font-medium text-slate-800">{titleCase(row.provinsi)}</p>
-                    <p className="text-[9px] text-slate-400">
+                    <p className="text-xs text-slate-500">
                       {row.kabupaten_count} kab/kota ·{" "}
                       {titleCase(row.top_komoditas || "—")}
                     </p>
@@ -365,7 +365,7 @@ function RegionalContent({ data, metric }: { data: RegionalResponse; metric: Met
           subtitle="Klik baris untuk memfilter provinsi dan kabupaten sekaligus."
           icon={Building2}
           action={
-            <span className="text-[10px] text-slate-400">
+            <span className="text-xs text-slate-500">
               {formatNumber(regencies.length)} wilayah
             </span>
           }
@@ -385,7 +385,7 @@ function RegionalContent({ data, metric }: { data: RegionalResponse; metric: Met
                     <p className="font-medium text-slate-800">
                       {titleCase(row.kabupaten_kota)}
                     </p>
-                    <p className="text-[9px] text-slate-400">
+                    <p className="text-xs text-slate-500">
                       {titleCase(row.provinsi)} · {titleCase(row.top_komoditas || "—")}
                     </p>
                   </div>
@@ -445,7 +445,7 @@ function RegionalContent({ data, metric }: { data: RegionalResponse; metric: Met
               <CircleDot className="h-4 w-4" />
               Reset semua filter
             </Button>
-            <div className="rounded-lg border border-slate-100 bg-slate-50/70 p-2.5 text-[10px] leading-relaxed text-slate-500">
+            <div className="rounded-lg border border-slate-100 bg-slate-50/70 p-2.5 text-xs leading-relaxed text-slate-500">
               Peta menggunakan batas 38 provinsi. Drill-down kabupaten/kota
               ditampilkan sebagai peringkat karena dataset tidak menyertakan batas
               geometri kabupaten.

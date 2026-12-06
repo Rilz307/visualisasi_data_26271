@@ -19,7 +19,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           {children}
         </main>
         <footer className="border-t border-slate-200/80 px-4 py-3 lg:px-6">
-          <div className="mx-auto flex w-full max-w-[1600px] flex-col gap-1 text-[10px] leading-relaxed text-slate-400 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mx-auto flex w-full max-w-[1600px] flex-col gap-1 text-xs leading-relaxed text-slate-500 sm:flex-row sm:items-center sm:justify-between">
             <p>
               KKP Insight · Data Statistik Produksi Perikanan Kementerian Kelautan dan
               Perikanan. Seluruh angka dihitung dari dataset yang dibersihkan oleh pipeline

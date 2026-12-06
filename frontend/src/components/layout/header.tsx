@@ -45,7 +45,7 @@ export function Header({ onMenu }: { onMenu: () => void }) {
             </div>
           ) : null}
           <div className="min-w-0">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-teal-700">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-teal-700">
               {meta.eyebrow}
             </p>
             <h1 className="truncate text-[15px] font-semibold tracking-tight text-slate-900">
@@ -57,7 +57,7 @@ export function Header({ onMenu }: { onMenu: () => void }) {
         <div className="hidden items-center gap-2 md:flex">
           <div
             className={cn(
-              "flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px]",
+              "flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs",
               error
                 ? "border-rose-200 bg-rose-50 text-rose-700"
                 : "border-slate-200 bg-slate-50 text-slate-600",
@@ -73,11 +73,11 @@ export function Header({ onMenu }: { onMenu: () => void }) {
             )}
             {error ? "API offline" : "Data aktif"}
           </div>
-          <div className="flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-[11px] text-slate-600">
+          <div className="flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-xs text-slate-600">
             <CalendarRange className="h-3 w-3 text-slate-400" />
             {yearLabel}
             {metadata ? (
-              <span className="text-slate-400">
+              <span className="text-slate-500">
                 · {metadata.years[0]}–{metadata.years[metadata.years.length - 1]}
               </span>
             ) : null}

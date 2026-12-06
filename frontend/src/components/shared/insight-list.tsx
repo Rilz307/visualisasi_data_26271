@@ -44,7 +44,7 @@ export function InsightList({
 }) {
   if (insights.length === 0) {
     return (
-      <p className="rounded-lg border border-dashed border-slate-200 bg-slate-50/60 p-4 text-center text-xs text-slate-400">
+      <p className="rounded-lg border border-dashed border-slate-200 bg-slate-50/60 p-4 text-center text-xs text-slate-500">
         Belum ada insight untuk filter ini.
       </p>
     );
@@ -68,16 +68,16 @@ export function InsightList({
               <Icon className={cn("mt-0.5 h-3.5 w-3.5 shrink-0", style.icon)} />
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-1.5">
-                  <h3 className="text-[11px] font-semibold leading-4 text-slate-800">
+                  <h3 className="text-xs font-semibold leading-4 text-slate-800">
                     {insight.title}
                   </h3>
                   {insight.metric ? (
-                    <span className="rounded bg-white/80 px-1 py-px text-[9px] font-medium uppercase tracking-wide text-slate-500">
+                    <span className="rounded bg-white/80 px-1 py-px text-[11px] font-medium uppercase tracking-wide text-slate-500">
                       {METRIC_BADGE[insight.metric] ?? insight.metric}
                     </span>
                   ) : null}
                 </div>
-                <p className="mt-0.5 text-[11px] leading-relaxed text-slate-600">
+                <p className="mt-0.5 text-xs leading-relaxed text-slate-600">
                   {insight.text}
                 </p>
               </div>

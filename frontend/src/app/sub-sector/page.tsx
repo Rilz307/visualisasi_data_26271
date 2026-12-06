@@ -184,7 +184,7 @@ function SubSectorContent({ data, metric }: { data: SubSectorResponse; metric: M
         subtitle={`${metric === "volume" ? "Volume" : "Nilai ekonomi"} per jenis usaha lintas tahun. Garis putus-putus adalah total.`}
         icon={TrendingUp}
         action={
-          <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2 py-0.5 text-[10px] text-slate-500">
+          <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-500">
             <ArrowUpRight className="h-3 w-3" />
             {data.trend_totals.length} tahun
           </span>
@@ -218,7 +218,7 @@ function SubSectorContent({ data, metric }: { data: SubSectorResponse; metric: M
                 render: (row) => (
                   <div>
                     <p className="font-medium text-slate-800">{row.jenis_usaha}</p>
-                    <p className="text-[9px] text-slate-400">{row.sub_sector}</p>
+                    <p className="text-xs text-slate-500">{row.sub_sector}</p>
                   </div>
                 ),
               },
@@ -275,7 +275,7 @@ function SubSectorContent({ data, metric }: { data: SubSectorResponse; metric: M
                 render: (row) => (
                   <div>
                     <p className="font-medium text-slate-800">{row.label}</p>
-                    <p className="text-[9px] text-slate-400">{row.sub_sector}</p>
+                    <p className="text-xs text-slate-500">{row.sub_sector}</p>
                   </div>
                 ),
               },

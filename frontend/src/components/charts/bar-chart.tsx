@@ -37,7 +37,7 @@ export function BarChart({
   if (sorted.length === 0) {
     return (
       <div
-        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-400"
+        className="flex items-center justify-center rounded-lg border border-dashed border-slate-200 bg-slate-50/60 text-xs text-slate-500"
         style={{ height }}
       >
         Tidak ada nilai untuk ditampilkan.
@@ -65,7 +65,7 @@ export function BarChart({
     },
     text: hints,
     textposition: "outside",
-    textfont: { size: 9, color: "#475569" },
+    textfont: { size: 11, color: "#475569" },
     cliponaxis: false,
     customdata: sorted.map((item, index) => [hints[index], fullLabels[index]]),
     hovertemplate: horizontal
@@ -82,17 +82,17 @@ export function BarChart({
           ? { l: 132, r: 54, t: 8, b: 24 }
           : { l: 48, r: 12, t: 8, b: 84 },
         xaxis: horizontal
-          ? { showgrid: true, zeroline: false, tickfont: { size: 9 } }
+          ? { showgrid: true, zeroline: false, tickfont: { size: 11 } }
           : {
               showgrid: false,
               zeroline: false,
               tickangle: -35,
-              tickfont: { size: 9 },
+              tickfont: { size: 11 },
               automargin: true,
             },
         yaxis: horizontal
-          ? { showgrid: false, zeroline: false, tickfont: { size: 10 } }
-          : { showgrid: true, zeroline: false, tickfont: { size: 9 } },
+          ? { showgrid: false, zeroline: false, tickfont: { size: 11 } }
+          : { showgrid: true, zeroline: false, tickfont: { size: 11 } },
         bargap: 0.32,
         hovermode: "closest",
         annotations: [],
@@ -121,7 +121,7 @@ export function MiniBars({
     <div className="space-y-2.5">
       {items.slice(0, 6).map((item) => (
         <div key={item.label} className="space-y-1">
-          <div className="flex items-center justify-between gap-2 text-[11px]">
+          <div className="flex items-center justify-between gap-2 text-xs">
             <span className="truncate text-slate-600">{titleCase(item.label)}</span>
             <span className="shrink-0 font-semibold text-slate-800">
               {metric === "volume" ? formatTon(item.value) : formatRupiah(item.value)}

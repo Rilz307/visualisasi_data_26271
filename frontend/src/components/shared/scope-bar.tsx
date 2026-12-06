@@ -38,7 +38,7 @@ export function ScopeBar({
           return (
             <span
               key={item.label}
-              className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-[10px] font-medium text-slate-500 shadow-sm"
+              className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-500 shadow-sm"
             >
               <Icon className="h-3 w-3 text-slate-400" />
               {item.label}
@@ -47,7 +47,7 @@ export function ScopeBar({
         })}
       </div>
       {note ? (
-        <div className="rounded-lg border border-amber-200 bg-amber-50/80 px-3 py-2 text-[11px] leading-relaxed text-amber-800">
+        <div className="rounded-lg border border-amber-200 bg-amber-50/80 px-3 py-2 text-xs leading-relaxed text-amber-800">
           <span className="font-semibold">Catatan cakupan: </span>
           {note}
         </div>

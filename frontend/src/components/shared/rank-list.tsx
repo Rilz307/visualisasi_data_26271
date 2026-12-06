@@ -31,7 +31,7 @@ export function RankList({
 }) {
   if (items.length === 0) {
     return (
-      <p className="rounded-lg border border-dashed border-slate-200 bg-slate-50/60 p-4 text-center text-xs text-slate-400">
+      <p className="rounded-lg border border-dashed border-slate-200 bg-slate-50/60 p-4 text-center text-xs text-slate-500">
         Tidak ada data peringkat untuk filter ini.
       </p>
     );
@@ -61,20 +61,20 @@ export function RankList({
           >
             <span
               className={cn(
-                "flex h-5 w-5 shrink-0 items-center justify-center rounded text-[10px] font-semibold",
+                "flex h-5 w-5 shrink-0 items-center justify-center rounded text-[11px] font-semibold",
                 index < 3
                   ? "bg-navy-950 text-white"
-                  : "bg-slate-100 text-slate-500",
+                  : "bg-slate-100 text-slate-600",
               )}
             >
               {index + 1}
             </span>
             <span className="min-w-0 flex-1">
               <span className="flex items-baseline justify-between gap-2">
-                <span className="truncate text-[11px] font-medium text-slate-700 group-hover:text-slate-900">
+                <span className="truncate text-xs font-medium text-slate-700 group-hover:text-slate-900">
                   {titleCase(item.label)}
                 </span>
-                <span className="shrink-0 text-[11px] font-semibold tabular-nums text-slate-800">
+                <span className="shrink-0 text-xs font-semibold tabular-nums text-slate-800">
                   {metric === "volume" ? formatTon(item.value) : formatRupiah(item.value)}
                 </span>
               </span>
@@ -87,12 +87,12 @@ export function RankList({
                     }}
                   />
                 </span>
-                <span className="w-9 shrink-0 text-right text-[9px] tabular-nums text-slate-400">
+                <span className="w-9 shrink-0 text-right text-xs tabular-nums text-slate-500">
                   {formatPercent(item.share)}
                 </span>
               </span>
               {showPrice || item.secondary ? (
-                <span className="mt-0.5 flex items-center justify-between gap-2 text-[9px] text-slate-400">
+                <span className="mt-0.5 flex items-center justify-between gap-2 text-xs text-slate-500">
                   <span className="truncate">{item.secondary ?? ""}</span>
                   {showPrice ? (
                     <span className="shrink-0">{formatPrice(item.price)}</span>
