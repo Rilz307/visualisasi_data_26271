@@ -47,7 +47,7 @@ export async function apiGet<T>(
   } catch (error) {
     if ((error as Error).name === "AbortError") throw error;
     throw new ApiError(
-      "Tidak dapat terhubung ke backend FastAPI. Pastikan server berjalan di port 8000.",
+      "Tidak dapat terhubung ke API internal Next.js. Pastikan server berjalan.",
     );
   }
 

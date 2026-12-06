@@ -12,7 +12,7 @@ import type { LucideIcon } from "lucide-react";
 export type Metric = "volume" | "nilai";
 
 export const API_BASE =
-  process.env.NEXT_PUBLIC_API_BASE_URL?.replace(/\/$/, "") ?? "/backend-api";
+  process.env.NEXT_PUBLIC_API_BASE_URL?.replace(/\/$/, "") ?? "/api";
 
 export const METRIC_LABEL: Record<Metric, string> = {
   volume: "Volume (Ton)",

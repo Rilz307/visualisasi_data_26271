@@ -1,15 +1,11 @@
-# Python
-backend/.venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-
 # Node / Next.js
 frontend/node_modules/
 frontend/.next/
 frontend/out/
 frontend/.env.local
 frontend/.env*.local
+frontend/tsconfig.tsbuildinfo
+frontend/AGENTS.md
 
 # OS / editor
 .DS_Store
