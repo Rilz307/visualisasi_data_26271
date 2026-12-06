@@ -1,0 +1,412 @@
+{
+  "generated_at": "2026-12-06T11:50:02.024008+00:00",
+  "pipeline_version": "1.0.0",
+  "dataset": {
+    "name": "Data Statistik Produksi Perikanan KKP",
+    "source": "Portal Data Kementerian Kelautan dan Perikanan (KKP)",
+    "reference_note": "Seluruh angka berasal dari CSV mentah yang tersedia di backend/data/raw."
+  },
+  "raw_rows": 158290,
+  "rows_read": 158290,
+  "clean_rows": 158262,
+  "rows_dropped_or_merged": 28,
+  "metadata_rows_skipped": 3,
+  "duplicate_rows_merged": 1,
+  "errors": [],
+  "files": [
+    {
+      "file": "Permintaan_alfathnazriel_gmail_com_1796542300.csv",
+      "dataset_type": "tangkap_laut",
+      "dataset_label": "Tangkap Laut",
+      "encoding": "utf-8-sig",
+      "delimiter": "comma",
+      "header_row": 1,
+      "metadata_rows_skipped": 1,
+      "raw_rows": 88015,
+      "rows_read": 88015,
+      "clean_rows": 88013,
+      "dropped": {
+        "zero_volume_and_value_rows": 2
+      },
+      "volume_unit": "Ton",
+      "value_unit": "Rp 000 (ribu rupiah)",
+      "value_multiplier": 1000.0,
+      "value_corrections": [],
+      "matra_inferred_rows": 0,
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "notes": []
+    },
+    {
+      "file": "Permintaan_alfathnazriel_gmail_com_1796544766.csv",
+      "dataset_type": "tangkap_darat",
+      "dataset_label": "Tangkap Perairan Darat",
+      "encoding": "utf-8-sig",
+      "delimiter": "comma",
+      "header_row": 1,
+      "metadata_rows_skipped": 1,
+      "raw_rows": 33058,
+      "rows_read": 33058,
+      "clean_rows": 33058,
+      "dropped": {},
+      "volume_unit": "Ton",
+      "value_unit": "Rp 000 (ribu rupiah)",
+      "value_multiplier": 1000.0,
+      "value_corrections": [],
+      "matra_inferred_rows": 0,
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "notes": []
+    },
+    {
+      "file": "Permintaan_alfathnazriel_gmail_com_1796545050.csv",
+      "dataset_type": "budidaya",
+      "dataset_label": "Budi Daya Pembesaran",
+      "encoding": "utf-8-sig",
+      "delimiter": "comma",
+      "header_row": 1,
+      "metadata_rows_skipped": 1,
+      "raw_rows": 37217,
+      "rows_read": 37217,
+      "clean_rows": 37191,
+      "dropped": {
+        "provisional_year_rows": 11,
+        "zero_volume_and_value_rows": 14,
+        "duplicate_dimension_rows_merged": 1
+      },
+      "volume_unit": "Ton",
+      "value_unit": "Rp 000 (ribu rupiah)",
+      "value_multiplier": 1000.0,
+      "value_corrections": [
+        {
+          "years": [
+            2017,
+            2018
+          ],
+          "additional_multiplier": 1000,
+          "rows": 5722,
+          "reason": "Seri nilai 2017-2018 pada ekspor budidaya 1.000x lebih kecil dibanding seri 2019+ untuk volume setara (harga implisit ~Rp 20/kg vs ~Rp 20.000/kg). Dikoreksi ke skala Rupiah penuh yang konsisten dengan tahun 2019-2025."
+        }
+      ],
+      "matra_inferred_rows": 5722,
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "notes": [
+        "Koreksi satuan nilai 2017-2018 (faktor 1.000) diterapkan; lihat value_corrections.",
+        "Matra kosong diisi dari kolom Jenis Pembesaran (5,722 baris)."
+      ]
+    }
+  ],
+  "columns": [
+    "tahun",
+    "provinsi",
+    "kabupaten_kota",
+    "jenis_usaha",
+    "sub_sector",
+    "matra",
+    "wpp",
+    "jenis_pembesaran",
+    "jenis_perairan",
+    "kelompok_ikan",
+    "jenis_ikan",
+    "komoditas",
+    "volume_ton",
+    "nilai_rp",
+    "harga_per_kg",
+    "row_count",
+    "source_file"
+  ],
+  "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "year_range": {
+    "min": 2017,
+    "max": 2025
+  },
+  "coverage": [
+    {
+      "tahun": 2017,
+      "jenis_usaha": "Budi Daya Pembesaran",
+      "rows": 785,
+      "volume_ton": 16114991.01,
+      "nilai_rp": 187153705000000.0
+    },
+    {
+      "tahun": 2018,
+      "jenis_usaha": "Budi Daya Pembesaran",
+      "rows": 4923,
+      "volume_ton": 15688735.08,
+      "nilai_rp": 193456596000000.0
+    },
+    {
+      "tahun": 2019,
+      "jenis_usaha": "Budi Daya Pembesaran",
+      "rows": 4844,
+      "volume_ton": 15425626.4,
+      "nilai_rp": 187643810987000.0
+    },
+    {
+      "tahun": 2019,
+      "jenis_usaha": "Tangkap Perairan Darat",
+      "rows": 4643,
+      "volume_ton": 705201.22,
+      "nilai_rp": 21619926272000.0
+    },
+    {
+      "tahun": 2020,
+      "jenis_usaha": "Budi Daya Pembesaran",
+      "rows": 4583,
+      "volume_ton": 14845017.29,
+      "nilai_rp": 176516529937000.0
+    },
+    {
+      "tahun": 2020,
+      "jenis_usaha": "Tangkap Perairan Darat",
+      "rows": 4437,
+      "volume_ton": 494952.2,
+      "nilai_rp": 15034961655000.0
+    },
+    {
+      "tahun": 2021,
+      "jenis_usaha": "Budi Daya Pembesaran",
+      "rows": 4648,
+      "volume_ton": 14648311.86,
+      "nilai_rp": 197790865040000.0
+    },
+    {
+      "tahun": 2021,
+      "jenis_usaha": "Tangkap Laut",
+      "rows": 14255,
+      "volume_ton": 6767571.48,
+      "nilai_rp": 179580858931000.0
+    },
+    {
+      "tahun": 2021,
+      "jenis_usaha": "Tangkap Perairan Darat",
+      "rows": 4661,
+      "volume_ton": 456938.07,
+      "nilai_rp": 15276093951000.0
+    },
+    {
+      "tahun": 2022,
+      "jenis_usaha": "Budi Daya Pembesaran",
+      "rows": 4318,
+      "volume_ton": 14776058.79,
+      "nilai_rp": 212993673352000.0
+    },
+    {
+      "tahun": 2022,
+      "jenis_usaha": "Tangkap Laut",
+      "rows": 14131,
+      "volume_ton": 7026431.89,
+      "nilai_rp": 192222345298000.0
+    },
+    {
+      "tahun": 2022,
+      "jenis_usaha": "Tangkap Perairan Darat",
+      "rows": 4758,
+      "volume_ton": 462972.22,
+      "nilai_rp": 16351611942000.0
+    },
+    {
+      "tahun": 2023,
+      "jenis_usaha": "Budi Daya Pembesaran",
+      "rows": 4269,
+      "volume_ton": 15361427.2,
+      "nilai_rp": 205378133056000.0
+    },
+    {
+      "tahun": 2023,
+      "jenis_usaha": "Tangkap Laut",
+      "rows": 14407,
+      "volume_ton": 7373522.12,
+      "nilai_rp": 206315672213000.0
+    },
+    {
+      "tahun": 2023,
+      "jenis_usaha": "Tangkap Perairan Darat",
+      "rows": 4688,
+      "volume_ton": 472088.41,
+      "nilai_rp": 16726706572000.0
+    },
+    {
+      "tahun": 2024,
+      "jenis_usaha": "Budi Daya Pembesaran",
+      "rows": 4362,
+      "volume_ton": 15754613.33,
+      "nilai_rp": 211636343835000.0
+    },
+    {
+      "tahun": 2024,
+      "jenis_usaha": "Tangkap Laut",
+      "rows": 21486,
+      "volume_ton": 7330900.4,
+      "nilai_rp": 202302311052000.0
+    },
+    {
+      "tahun": 2024,
+      "jenis_usaha": "Tangkap Perairan Darat",
+      "rows": 5033,
+      "volume_ton": 480725.04,
+      "nilai_rp": 16521111135000.0
+    },
+    {
+      "tahun": 2025,
+      "jenis_usaha": "Budi Daya Pembesaran",
+      "rows": 4460,
+      "volume_ton": 14898258.76,
+      "nilai_rp": 204837084667000.0
+    },
+    {
+      "tahun": 2025,
+      "jenis_usaha": "Tangkap Laut",
+      "rows": 23734,
+      "volume_ton": 7596785.12,
+      "nilai_rp": 190105966267000.0
+    },
+    {
+      "tahun": 2025,
+      "jenis_usaha": "Tangkap Perairan Darat",
+      "rows": 4838,
+      "volume_ton": 470523.45,
+      "nilai_rp": 15779231468000.0
+    }
+  ],
+  "dimensions": {
+    "provinsi": 38,
+    "provinsi_tidak_terpetakan": [],
+    "kabupaten_kota": 528,
+    "jenis_usaha": [
+      "Budi Daya Pembesaran",
+      "Tangkap Laut",
+      "Tangkap Perairan Darat"
+    ],
+    "sub_sector": [
+      "Budidaya",
+      "Tangkap"
+    ],
+    "matra": [
+      "Laut",
+      "Payau",
+      "Tawar"
+    ],
+    "kelompok_ikan": 195,
+    "jenis_ikan": 1114,
+    "komoditas": 1167,
+    "wpp": 13,
+    "jenis_pembesaran": 13,
+    "jenis_perairan": 5
+  },
+  "units": {
+    "volume": "Ton (baris non-Ton dikeluarkan dari agregasi tonase)",
+    "value": "Rupiah penuh (nilai Rp 000 dikalikan 1.000)",
+    "price": "Rp per kilogram (nilai_rp / (volume_ton * 1.000))"
+  },
+  "value_corrections": [
+    {
+      "file": "Permintaan_alfathnazriel_gmail_com_1796545050.csv",
+      "years": [
+        2017,
+        2018
+      ],
+      "additional_multiplier": 1000,
+      "rows": 5722,
+      "reason": "Seri nilai 2017-2018 pada ekspor budidaya 1.000x lebih kecil dibanding seri 2019+ untuk volume setara (harga implisit ~Rp 20/kg vs ~Rp 20.000/kg). Dikoreksi ke skala Rupiah penuh yang konsisten dengan tahun 2019-2025."
+    }
+  ],
+  "checks": {
+    "duplicate_rows_merged": 1,
+    "negative_volume_rows": 0,
+    "negative_value_rows": 0,
+    "zero_volume_rows": 470,
+    "zero_value_rows": 21,
+    "missing_kabupaten_rows": 843,
+    "missing_matra_rows": 0,
+    "non_ton_volume_rows": 0,
+    "provisional_rows_dropped": 11,
+    "matra_inferred_rows": 5722,
+    "unit_consistency": "Lolos: hanya satuan Ton yang digunakan untuk agregasi volume."
+  },
+  "province_aliases": {
+    "DI YOGYAKARTA": "DAERAH ISTIMEWA YOGYAKARTA",
+    "YOGYAKARTA": "DAERAH ISTIMEWA YOGYAKARTA",
+    "DIY": "DAERAH ISTIMEWA YOGYAKARTA",
+    "KEP BANGKA BELITUNG": "KEPULAUAN BANGKA BELITUNG",
+    "BANGKA BELITUNG": "KEPULAUAN BANGKA BELITUNG",
+    "JAKARTA RAYA": "DKI JAKARTA",
+    "DKI JAKARTA RAYA": "DKI JAKARTA",
+    "NANGGROE ACEH DARUSSALAM": "ACEH",
+    "NANGGROE ACEH DARUSALAM": "ACEH",
+    "ACEH DARUSSALAM": "ACEH",
+    "PAPUA BARAT DAYA": "PAPUA BARAT DAYA"
+  },
+  "official_provinces": [
+    "ACEH",
+    "BALI",
+    "BANTEN",
+    "BENGKULU",
+    "DAERAH ISTIMEWA YOGYAKARTA",
+    "DKI JAKARTA",
+    "GORONTALO",
+    "JAMBI",
+    "JAWA BARAT",
+    "JAWA TENGAH",
+    "JAWA TIMUR",
+    "KALIMANTAN BARAT",
+    "KALIMANTAN SELATAN",
+    "KALIMANTAN TENGAH",
+    "KALIMANTAN TIMUR",
+    "KALIMANTAN UTARA",
+    "KEPULAUAN BANGKA BELITUNG",
+    "KEPULAUAN RIAU",
+    "LAMPUNG",
+    "MALUKU",
+    "MALUKU UTARA",
+    "NUSA TENGGARA BARAT",
+    "NUSA TENGGARA TIMUR",
+    "PAPUA",
+    "PAPUA BARAT",
+    "PAPUA BARAT DAYA",
+    "PAPUA PEGUNUNGAN",
+    "PAPUA SELATAN",
+    "PAPUA TENGAH",
+    "RIAU",
+    "SULAWESI BARAT",
+    "SULAWESI SELATAN",
+    "SULAWESI TENGAH",
+    "SULAWESI TENGGARA",
+    "SULAWESI UTARA",
+    "SUMATERA BARAT",
+    "SUMATERA SELATAN",
+    "SUMATERA UTARA"
+  ]
+}
